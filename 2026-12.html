@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>熊野林星会 定例会 議事録 2026年12月13日</title>
+<style>
+  :root{
+    --green:#2e6b35; --green-d:#1f4a25; --gold:#b8862b; --red:#953525;
+    --bg:#f6f4ee; --card:#ffffff; --ink:#222; --muted:#6b6b6b; --line:#e3ddd0;
+  }
+  *{box-sizing:border-box}
+  body{font-family:"Yu Gothic","Hiragino Kaku Gothic ProN","Meiryo",sans-serif;
+    color:var(--ink); background:var(--bg); margin:0; line-height:1.75;}
+  .wrap{max-width:880px; margin:0 auto; padding:32px 20px 80px;}
+  header.doc{background:linear-gradient(135deg,var(--green),var(--green-d));
+    color:#fff; border-radius:14px; padding:26px 30px; box-shadow:0 6px 18px rgba(0,0,0,.12);}
+  header.doc .eyebrow{font-size:13px; letter-spacing:.18em; opacity:.85; margin:0 0 6px}
+  header.doc h1{margin:0; font-size:25px; letter-spacing:.02em}
+  header.doc .sub{margin-top:6px; font-size:13.5px; opacity:.9}
+  .backlink{display:inline-block; margin:14px 0 0; font-size:13px; color:var(--green); text-decoration:none}
+  .backlink:hover{text-decoration:underline}
+  .meta{display:flex; flex-wrap:wrap; gap:8px 26px; margin:14px 0 6px;
+    background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 20px;}
+  .meta div{font-size:13.5px}
+  .meta b{color:var(--green-d)}
+
+  /* 決定事項ハイライト */
+  .summary{background:linear-gradient(135deg,#eef3ec,#e3eede); border:1px solid #cfe0c9;
+    border-radius:12px; padding:16px 22px; margin:16px 0;}
+  .summary h2{margin:0 0 8px; font-size:15px; color:var(--green-d); letter-spacing:.05em}
+  .summary ol{margin:0; padding-left:1.3em}
+  .summary li{margin:4px 0; font-size:14px}
+  .summary b{color:var(--green-d)}
+
+  section.card{background:var(--card); border:1px solid var(--line); border-radius:12px;
+    padding:18px 24px; margin:16px 0; box-shadow:0 2px 6px rgba(0,0,0,.03);}
+  h2.agenda{font-size:17px; color:var(--green-d); margin:0 0 12px; padding-left:12px;
+    border-left:6px solid var(--gold); display:flex; align-items:center; gap:10px;}
+  h2.agenda .no{background:var(--green); color:#fff; font-size:13px; border-radius:50%;
+    width:25px; height:25px; display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto;}
+  h3{font-size:14px; color:var(--green-d); margin:14px 0 5px}
+  ul{margin:5px 0; padding-left:1.25em}
+  li{margin:3px 0; font-size:14px}
+  .concl{background:#f3f8f1; border-left:4px solid var(--green); padding:7px 12px; margin:8px 0;
+    font-size:14px; border-radius:0 6px 6px 0}
+  .concl b{color:var(--green-d)}
+  .warn{background:#fdf4f2; border-left:4px solid var(--red); padding:7px 12px; margin:8px 0;
+    font-size:13.5px; border-radius:0 6px 6px 0}
+  .warn b{color:var(--red)}
+  .carry{font-size:13px; color:var(--muted); margin:8px 0 0; padding-left:12px; border-left:3px solid var(--line)}
+  .tag{display:inline-block; font-size:11.5px; background:#eef3ec; color:var(--green-d);
+    border:1px solid #d4e2d0; border-radius:20px; padding:1px 9px; margin-left:6px;}
+  table{width:100%; border-collapse:collapse; margin:7px 0; font-size:13.5px}
+  th,td{border:1px solid var(--line); padding:6px 10px; text-align:left; vertical-align:top}
+  th{background:#eef3ec; color:var(--green-d); white-space:nowrap}
+  .action th{background:#fbf3e2; color:var(--gold)}
+  .check th{background:#fdf0ec; color:var(--red)}
+  .owner{font-weight:bold; color:var(--green-d); white-space:nowrap}
+  .sched td:first-child{white-space:nowrap; font-weight:bold; color:var(--green-d)}
+  .next{background:linear-gradient(135deg,#fbf6ea,#f3ead2); border:1px solid #e6d9b6;
+    border-radius:12px; padding:16px 22px; margin-top:20px; text-align:center;}
+  .next .label{font-size:12.5px; color:var(--gold); letter-spacing:.1em}
+  .next .date{font-size:21px; font-weight:bold; color:var(--green-d); margin-top:4px}
+  footer.doc{margin-top:28px; font-size:12px; color:var(--muted); text-align:center; line-height:1.7}
+  footer.doc a{color:var(--green)}
+
+  /* ---- イラスト ---- */
+  .band{display:block; width:100%; height:56px; margin:10px 0 -4px; border-radius:10px}
+  h2.agenda .illus{margin-left:auto; width:62px; height:62px; flex:0 0 auto}
+  .next .illus{width:64px; height:64px; display:block; margin:0 auto 2px}
+  @media (max-width:560px){
+    h2.agenda .illus{width:46px; height:46px}
+    .band{height:42px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="doc">
+    <p class="eyebrow">熊野林星会　定例会　議事録</p>
+    <h1>2026年12月度 定例会</h1>
+    <div class="sub">熊野材のファンを増やし、地域に貢献する ── 木育・製材・林業の連携活動</div>
+  </header>
+
+  <a class="backlink" href="index.html">‹ 議事録一覧へ戻る</a>
+
+  <svg class="band" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <rect width="1200" height="120" fill="#eef3ec"/>
+    <path d="M0 120 L120 44 L215 92 L330 30 L455 96 L570 40 L690 100 L800 46 L920 94 L1040 36 L1160 90 L1200 62 L1200 120 Z" fill="#cfe0c9"/>
+    <path d="M0 120 L95 70 L200 110 L310 62 L430 114 L545 66 L665 116 L790 70 L905 112 L1025 64 L1140 108 L1200 84 L1200 120 Z" fill="#a8c8a3"/>
+    <path d="M0 120 L110 96 L235 120 L360 92 L490 120 L615 94 L740 120 L865 92 L990 120 L1115 96 L1200 116 L1200 120 Z" fill="#2e6b35"/>
+  </svg>
+
+  <div class="meta">
+    <div><b>開催日</b>　2026年12月13日（日）／Zoom</div>
+    <div><b>会体</b>　熊野林星会（三重県熊野市）</div>
+    <div><b>次回</b>　2027年1月10日（日）／木挽座 ── 定例会のあとプレゼン強化合宿</div>
+  </div>
+
+  <!-- 決定事項ハイライト -->
+  <div class="summary">
+    <h2>■ 本日の決定事項（要点）</h2>
+    <ol>
+      <li><b>木工コンクールの受賞作品を学校へ返却</b>。井戸＝伸卓（2点）／神志山＝良成（2点）／金山＝樋口（3点）。</li>
+      <li><b>住友林業 セーザイゲーム（2027年1月19日・火）</b>は<b>良成が欠席</b>となり、<b>代わりに樋口が出席</b>。出席は<b>田中・樋口・井上</b>の3名。</li>
+      <li>東京での<b>ビジネスホテルの宿泊数を減らす</b>。田中は木青連理事会のため事前に東京入り、樋口・井上は<b>1/18に移動し1/20に帰着</b>。</li>
+      <li>出張の<b>交通費・宿泊費（＋α）には、佐奈小学校と愛媛大学の謝金を使う</b>。</li>
+      <li><b>プレゼン強化合宿</b>を<b>1/10（日）の定例会のあと</b>に行う。</li>
+      <li><b>三重県木青連の忘年会（12/19・土）</b>には田中・樋口・井上が出席。</li>
+      <li>セーザイゲームは<b>アプリが完成</b>。説明プレゼンの<b>作り直し（Reデザイン）は来年</b>行う。</li>
+    </ol>
+  </div>
+
+  <!-- 1 -->
+  <section class="card">
+    <h2 class="agenda"><span class="no">1</span>木工コンクール 受賞作品の返却<svg class="illus" viewBox="0 0 120 100" role="img" aria-label="受賞作品を学校へ届けるイラスト"><circle cx="34" cy="30" r="15" fill="#b8862b"/><circle cx="34" cy="30" r="8" fill="#fbf6ea"/><path d="M27 43 L23 70 L34 62 L45 70 L41 43 Z" fill="#953525"/><path d="M66 46 L86 30 L106 46 Z" fill="#2e6b35"/><rect x="70" y="46" width="32" height="30" fill="#f6f4ee" stroke="#2e6b35" stroke-width="3"/><rect x="81" y="58" width="10" height="18" fill="#3d7753"/><path d="M6 86 H114" stroke="#e3ddd0" stroke-width="3.5" stroke-linecap="round"/></svg></h2>
+    <table>
+      <tr><th>返却先</th><th>点数</th><th>担当（敬称略）</th></tr>
+      <tr><td>井戸</td><td>2点</td><td>野地伸卓</td></tr>
+      <tr><td>神志山</td><td>2点</td><td>野地良成</td></tr>
+      <tr><td>金山</td><td>3点</td><td>樋口</td></tr>
+    </table>
+    <div class="concl"><b>決定：</b>受賞作品<b>計7点</b>を、上の3名が手分けして各校へ返却する。</div>
+    <p class="carry"><b>前回（10/17）からの継続：</b>入賞しなかった作品の学校への返却（井上）、作品の引き取りが進まない課題。改善策として個人登録制・学校ごとの担当者を検討中。</p>
+  </section>
+
+  <!-- 2 -->
+  <section class="card">
+    <h2 class="agenda"><span class="no">2</span>住友林業 セーザイゲーム <span class="tag">2027/1/19(火)</span><svg class="illus" viewBox="0 0 120 100" role="img" aria-label="東京での企業向け研修のイラスト"><rect x="16" y="30" width="30" height="52" fill="#3d7753"/><rect x="52" y="16" width="32" height="66" fill="#2e6b35"/><rect x="90" y="40" width="20" height="42" fill="#1f4a25"/><rect x="22" y="38" width="7" height="8" fill="#fbf6ea"/><rect x="34" y="38" width="7" height="8" fill="#fbf6ea"/><rect x="22" y="52" width="7" height="8" fill="#fbf6ea"/><rect x="34" y="52" width="7" height="8" fill="#fbf6ea"/><rect x="58" y="24" width="8" height="9" fill="#fbf6ea"/><rect x="70" y="24" width="8" height="9" fill="#fbf6ea"/><rect x="58" y="40" width="8" height="9" fill="#b8862b"/><rect x="70" y="40" width="8" height="9" fill="#fbf6ea"/><rect x="58" y="56" width="8" height="9" fill="#fbf6ea"/><rect x="70" y="56" width="8" height="9" fill="#b8862b"/><rect x="95" y="48" width="10" height="8" fill="#fbf6ea"/><rect x="95" y="62" width="10" height="8" fill="#fbf6ea"/><path d="M8 82 H116" stroke="#8a6a3a" stroke-width="5" stroke-linecap="round"/><path d="M6 92 H114" stroke="#e3ddd0" stroke-width="3.5" stroke-linecap="round"/></svg></h2>
+    <h3>出席者</h3>
+    <ul>
+      <li><b>良成は欠席</b>となる。<b>代わりに樋口が出席</b>する。</li>
+      <li>出席は<b>田中・樋口・井上</b>の3名。</li>
+    </ul>
+    <h3>移動と宿泊</h3>
+    <table>
+      <tr><th>田中</th><td>木青連の理事会に出席するため、<b>事前に東京入り</b></td></tr>
+      <tr><th>樋口・井上</th><td><b>1/18（月）に移動</b> → 1/19（火）本番 → <b>1/20（水）に帰着</b></td></tr>
+      <tr><th>宿泊</th><td>東京のビジネスホテルの<b>宿泊数を減らす</b></td></tr>
+    </table>
+    <h3>費用（愛媛県セーザイゲームの謝礼金の件）</h3>
+    <ul>
+      <li><b>佐奈小学校と愛媛大学の謝金を使う。</b>交通費と宿泊費、＋αに充てる。</li>
+    </ul>
+    <div class="concl"><b>決定：</b>出席は田中・樋口・井上の3名。宿泊数を減らし、費用は佐奈小学校・愛媛大学の謝金でまかなう。</div>
+    <p class="carry"><b>前回（10/17）の予定表より：</b>1/19（火）住林フォレスト セーザイゲーム（コンセプトカフェ）。</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="card">
+    <h2 class="agenda"><span class="no">3</span>プレゼン強化合宿 <span class="tag">2027/1/10(日)</span><svg class="illus" viewBox="0 0 120 100" role="img" aria-label="プレゼンの練習のイラスト"><rect x="14" y="16" width="62" height="42" rx="4" fill="#f6f4ee" stroke="#2e6b35" stroke-width="3.2"/><rect x="24" y="38" width="8" height="12" fill="#a8c8a3"/><rect x="37" y="30" width="8" height="20" fill="#3d7753"/><rect x="50" y="24" width="8" height="26" fill="#b8862b"/><path d="M45 58 V74" stroke="#1f4a25" stroke-width="3.2"/><circle cx="94" cy="36" r="10" fill="#1f4a25"/><path d="M80 76 a14 14 0 0 1 28 0 Z" fill="#2e6b35"/><path d="M84 52 L72 40" stroke="#b8862b" stroke-width="3.4" stroke-linecap="round"/><path d="M6 88 H114" stroke="#e3ddd0" stroke-width="3.5" stroke-linecap="round"/></svg></h2>
+    <ul>
+      <li>次回<b>1月10日（日）の定例会が終わったあと</b>、続けて<b>プレゼン強化合宿</b>を行う。会場は<b>木挽座</b>。</li>
+      <li>1/19の住友林業での本番、来年のセーザイゲーム説明プレゼンの作り直しに向けた準備の場になる。</li>
+    </ul>
+    <div class="concl"><b>決定：</b>1/10（日）定例会後に、木挽座でプレゼン強化合宿を行う。</div>
+  </section>
+
+  <!-- 4 -->
+  <section class="card">
+    <h2 class="agenda"><span class="no">4</span>三重県木青連 忘年会 <span class="tag">12/19(土)</span><svg class="illus" viewBox="0 0 120 100" role="img" aria-label="忘年会のイラスト"><path d="M30 30 h22 l-4 40 h-14 Z" fill="#f6f4ee" stroke="#b8862b" stroke-width="3"/><path d="M33 40 h16 l-2 28 h-12 Z" fill="#d6ab5e"/><path d="M68 30 h22 l-4 40 h-14 Z" fill="#f6f4ee" stroke="#b8862b" stroke-width="3"/><path d="M71 40 h16 l-2 28 h-12 Z" fill="#d6ab5e"/><path d="M58 20 l3 6 6 3 -6 3 -3 6 -3 -6 -6 -3 6 -3 Z" fill="#953525"/><path d="M6 86 H114" stroke="#e3ddd0" stroke-width="3.5" stroke-linecap="round"/></svg></h2>
+    <ul>
+      <li>2026年12月19日（土）。<b>田中・樋口・井上</b>が出席する。</li>
+    </ul>
+  </section>
+
+  <!-- 5 -->
+  <section class="card">
+    <h2 class="agenda"><span class="no">5</span>セーザイゲームのアップデート<svg class="illus" viewBox="0 0 120 100" role="img" aria-label="ゲームとアプリのイラスト"><rect x="10" y="42" width="42" height="34" rx="4" fill="#b8862b"/><path d="M10 42 L30 30 L72 30 L52 42 Z" fill="#d6ab5e"/><path d="M72 30 L72 64 L52 76 L52 42 Z" fill="#8a6a3a"/><rect x="80" y="20" width="28" height="50" rx="6" fill="#f6f4ee" stroke="#2e6b35" stroke-width="3.2"/><path d="M87 36 l5 5 9 -10" stroke="#2e6b35" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M88 52 h12 M88 59 h8" stroke="#a8c8a3" stroke-width="3" stroke-linecap="round"/><path d="M6 88 H114" stroke="#e3ddd0" stroke-width="3.5" stroke-linecap="round"/></svg></h2>
+    <h3>報告</h3>
+    <ul>
+      <li><b>アプリが完成</b>した。</li>
+      <li><b>紙幣の配布</b>：紙幣が足りていない購入者さんに送るかどうか（検討中）。</li>
+    </ul>
+    <h3>説明プレゼンのReデザイン（来年）</h3>
+    <ul>
+      <li>セーザイゲームの説明プレゼンを<b>来年作り直す</b>。</li>
+      <li>一般の方に対しては、<b>部材のことなど専門用語が分かりづらい</b>部分がある。</li>
+    </ul>
+    <h3>出たアイデア</h3>
+    <ul>
+      <li><b>セーザイゲームのファシリ（進行役）を育てるイベント</b>が良いのではないか。</li>
+      <li><b>速水林業の林業研修のポップ版</b>のような形はどうか。</li>
+    </ul>
+    <div class="concl"><b>決定：</b>アプリは完成。説明プレゼンの作り直しは来年。紙幣の配布とファシリイベントは引き続き検討。</div>
+  </section>
+
+  <!-- 6 -->
+  <section class="card">
+    <h2 class="agenda"><span class="no">6</span>福岡木青連 60周年イベント<svg class="illus" viewBox="0 0 120 100" role="img" aria-label="招待状のイラスト"><rect x="14" y="28" width="66" height="46" rx="4" fill="#f6f4ee" stroke="#2e6b35" stroke-width="3.2"/><path d="M14 30 L47 54 L80 30" stroke="#2e6b35" stroke-width="3.2" fill="none" stroke-linejoin="round"/><circle cx="94" cy="30" r="14" fill="#b8862b"/><text x="94" y="35" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">60</text><path d="M6 88 H114" stroke="#e3ddd0" stroke-width="3.5" stroke-linecap="round"/></svg></h2>
+    <ul>
+      <li><b>福岡木青連の60周年イベントに呼ばれた</b>。</li>
+      <li>開催地の<b>うきは市</b>は木育に力を入れており、<b>すでにセーザイゲームを活用</b>している。</li>
+    </ul>
+  </section>
+
+  <!-- アクション -->
+  <section class="card">
+    <h2 class="agenda"><span class="no">★</span>アクションアイテム<svg class="illus" viewBox="0 0 120 100" role="img" aria-label="担当と宿題のイラスト"><rect x="20" y="16" width="66" height="74" rx="6" fill="#f6f4ee" stroke="#b8862b" stroke-width="3.4"/><rect x="40" y="8" width="26" height="14" rx="4" fill="#b8862b"/><path d="M32 40 l5 5 9 -10" stroke="#2e6b35" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 58 l5 5 9 -10" stroke="#2e6b35" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 76 l5 5 9 -10" stroke="#a8c8a3" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 42 h24 M54 60 h24 M54 78 h16" stroke="#e3ddd0" stroke-width="3.4" stroke-linecap="round"/><path d="M92 30 l3.4 7.6 7.6 3.4 -7.6 3.4 -3.4 7.6 -3.4 -7.6 -7.6 -3.4 7.6 -3.4 Z" fill="#b8862b"/></svg></h2>
+    <table class="action">
+      <tr><th>担当</th><th>内容</th><th>関連</th></tr>
+      <tr><td class="owner">伸卓</td><td>受賞作品を<b>井戸へ返却（2点）</b></td><td>コンクール</td></tr>
+      <tr><td class="owner">良成</td><td>受賞作品を<b>神志山へ返却（2点）</b></td><td>コンクール</td></tr>
+      <tr><td class="owner">樋口</td><td>受賞作品を<b>金山へ返却（3点）</b> ／ 1/19 住友林業に<b>良成の代わりに出席</b>（1/18移動・1/20帰着）</td><td>コンクール・住友林業</td></tr>
+      <tr><td class="owner">田中</td><td>1/19 住友林業に出席（<b>木青連理事会のため事前に東京入り</b>） ／ 12/19 三重県木青連 忘年会に出席</td><td>住友林業・忘年会</td></tr>
+      <tr><td class="owner">井上</td><td>1/19 住友林業に出席（1/18移動・1/20帰着） ／ 12/19 三重県木青連 忘年会に出席</td><td>住友林業・忘年会</td></tr>
+      <tr><td class="owner">全体</td><td>東京の<b>ビジネスホテルの宿泊数を減らして手配</b> ／ 1/10 定例会後の<b>プレゼン強化合宿</b> ／ セーザイゲームの<b>紙幣を不足している購入者さんに送るか</b>決める</td><td>住友林業・合宿・教材</td></tr>
+    </table>
+  </section>
+
+  <!-- 今後の予定 -->
+  <section class="card">
+    <h2 class="agenda"><span class="no">📅</span>今後の予定<svg class="illus" viewBox="0 0 120 100" role="img" aria-label="今後の予定のイラスト"><rect x="14" y="20" width="92" height="72" rx="8" fill="#f6f4ee" stroke="#2e6b35" stroke-width="3.4"/><path d="M14 40 h92" stroke="#2e6b35" stroke-width="3.4"/><rect x="14" y="20" width="92" height="20" rx="8" fill="#2e6b35"/><rect x="32" y="10" width="8" height="18" rx="4" fill="#1f4a25"/><rect x="80" y="10" width="8" height="18" rx="4" fill="#1f4a25"/><circle cx="34" cy="54" r="5" fill="#b8862b"/><circle cx="55" cy="54" r="5" fill="#953525"/><circle cx="76" cy="54" r="5" fill="#a8c8a3"/><circle cx="34" cy="74" r="5" fill="#a8c8a3"/><circle cx="55" cy="74" r="5" fill="#b8862b"/><circle cx="76" cy="74" r="5" fill="#a8c8a3"/></svg></h2>
+    <table class="sched">
+      <tr><td>12/19(土)</td><td>三重県木青連 忘年会 ／ 田中・樋口・井上</td></tr>
+      <tr><td>1/10(日)</td><td><b>定例会（木挽座）→ 続けてプレゼン強化合宿</b></td></tr>
+      <tr><td>1/18(月)</td><td>樋口・井上 東京へ移動（田中は理事会のため先に東京入り）</td></tr>
+      <tr><td>1/19(火)</td><td><b>住友林業 セーザイゲーム</b> ／ 田中・樋口・井上</td></tr>
+      <tr><td>1/20(水)</td><td>樋口・井上 帰着</td></tr>
+    </table>
+  </section>
+
+  <!-- 要確認 -->
+  <section class="card">
+    <h2 class="agenda"><span class="no">?</span>要確認事項（次回までに）<svg class="illus" viewBox="0 0 120 100" role="img" aria-label="要確認事項のイラスト"><circle cx="52" cy="46" r="30" fill="#fdf4f2" stroke="#953525" stroke-width="5"/><path d="M74 68 L104 96" stroke="#953525" stroke-width="9" stroke-linecap="round"/><path d="M44 36 a9 9 0 1 1 9 12 v5" stroke="#953525" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="53" cy="60" r="3.4" fill="#953525"/></svg></h2>
+    <table class="check">
+      <tr><th>項目</th><th>内容</th></tr>
+      <tr><td>本日の出席者</td><td>メモに出席者の記載がないため、空欄にしています。</td></tr>
+      <tr><td>返却先の学校名</td><td>メモは「井戸」「神志山」「金山」。正式な学校名（○○小学校など）。</td></tr>
+      <tr><td>謝金の使い方</td><td>「佐奈小学校・愛媛大学の謝金を、東京出張の交通費・宿泊費＋αに使う」と読みました。この理解で合っているか。</td></tr>
+      <tr><td>ホテルの手配</td><td>宿泊数を減らした手配を誰が行うか。</td></tr>
+      <tr><td>紙幣の配布</td><td>不足している購入者さんへ送るかどうか、送る場合の担当。</td></tr>
+      <tr><td>福岡木青連 60周年</td><td>イベントの日程・誰が行くか・何をするか（セーザイゲームを行うか）。</td></tr>
+      <tr><td>次回の開始時刻</td><td>1/10（日）木挽座の集合時刻（前回まで8:00）。</td></tr>
+    </table>
+  </section>
+
+  <div class="next">
+    <svg class="illus" viewBox="0 0 120 100" role="img" aria-label="次回定例会のイラスト"><rect x="14" y="20" width="92" height="64" rx="8" fill="#f6f4ee" stroke="#2e6b35" stroke-width="3.4"/><rect x="14" y="20" width="92" height="18" rx="8" fill="#2e6b35"/><text x="60" y="72" text-anchor="middle" font-size="30" font-weight="bold" fill="#1f4a25">10</text></svg>
+    <div class="label">NEXT MEETING ── 次回定例会</div>
+    <div class="date">2027年 1月10日（日）</div>
+    <div style="font-size:14px;color:#1f4a25;margin-top:4px">木挽座 ── 定例会のあと、そのままプレゼン強化合宿</div>
+  </div>
+
+  <footer class="doc">
+    熊野林星会 定例会 議事録｜作成 2026年12月13日｜情報源：定例会メモ「2026-12-13 熊野林星会定例会.xlsx」・前回議事録（2026-10）<br>
+    <span style="color:#953525">※Zoomで開催。本議事録は会議メモをもとに作成しています。<b>社外にも見える形で公開する前に、必ず内容のご確認をお願いします。</b></span><br>
+    熊野林星会は熊野材のファンを増やし地域に貢献する林業関係者の会（三重県熊野市）。
+    主な活動：親子木工教室・木工コンクール・木育出前授業・林業体験、三重大学と共同開発の「セーザイゲーム」（2023 ウッドデザイン賞 林野庁長官賞）。<br>
+    参考：<a href="https://rinseikai.net/">rinseikai.net</a>
+  </footer>
+
+</div>
+</body>
+</html>
